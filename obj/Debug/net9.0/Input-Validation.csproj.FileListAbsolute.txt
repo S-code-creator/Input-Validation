@@ -1,0 +1,14 @@
+F:\Input-Validation\bin\Debug\net9.0\Input-Validation.exe
+F:\Input-Validation\bin\Debug\net9.0\Input-Validation.deps.json
+F:\Input-Validation\bin\Debug\net9.0\Input-Validation.runtimeconfig.json
+F:\Input-Validation\bin\Debug\net9.0\Input-Validation.dll
+F:\Input-Validation\bin\Debug\net9.0\Input-Validation.pdb
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.GeneratedMSBuildEditorConfig.editorconfig
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.AssemblyInfoInputs.cache
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.AssemblyInfo.cs
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.csproj.CoreCompileInputs.cache
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.dll
+F:\Input-Validation\obj\Debug\net9.0\refint\Input-Validation.dll
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.pdb
+F:\Input-Validation\obj\Debug\net9.0\Input-Validation.genruntimeconfig.cache
+F:\Input-Validation\obj\Debug\net9.0\ref\Input-Validation.dll
